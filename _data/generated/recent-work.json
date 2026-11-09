@@ -1,44 +1,49 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-02T09:39:29.602Z",
+  "updatedAt": "2026-11-09T09:56:47.917Z",
   "entries": [
     {
-      "id": "pins-landing-prototype-c",
-      "date": "2026-10-27",
-      "headline": "Built a Pins video-downloader landing-page prototype",
-      "summary": "Added an SEO-focused landing page with a split hero, download demo, capability tabs with screen recordings, synced how-to content, FAQ, and structured data for SoftwareApplication, HowTo, and FAQPage.",
-      "technologies": [
-        "JavaScript",
-        "HTML",
-        "CSS",
-        "SEO structured data"
-      ],
-      "evidenceUrl": "https://github.com/Michaelvasandani/pins-landing/commit/045c1c904372e159d981c03167414885ec78da22"
-    },
-    {
-      "id": "pins-landing-media-pipeline",
-      "date": "2026-10-27",
-      "headline": "Developed Pins product media and video-edit pipeline",
-      "summary": "Added a design-language system, edited how-it-works and demo videos, prototype variants, product screenshots, and supporting video-edit scripts for the Pins landing experience.",
+      "id": "feed-the-hack-campaign-board",
+      "date": "2026-11-07",
+      "headline": "Built an end-to-end campaign board with creator discovery and AI insights",
+      "summary": "Implemented the Feed the Hack campaign pipeline across fetching, classification, metrics, search, creator discovery, and a React/FastAPI board. Added GMI video signals, Claude/GMI campaign insights, fallback behavior, saved boards, outreach drafts, next briefs, and an ask bar.",
       "technologies": [
         "Python",
-        "JavaScript",
-        "HTML",
-        "CSS",
-        "Video editing"
+        "FastAPI",
+        "React",
+        "TypeScript",
+        "Oriane",
+        "GMI Cloud",
+        "Claude"
       ],
-      "evidenceUrl": "https://github.com/Michaelvasandani/pins-landing/commit/a77e42f2a434eecf5120f6b4e759b5b3fb5dc9b7"
+      "evidenceUrl": "https://github.com/Michaelvasandani/Feed-the-hack/commit/a6327d156023ab54f6ebf1aa4fc9d10f4b71eafb"
+    },
+    {
+      "id": "feed-the-hack-ui-redesign-performance",
+      "date": "2026-11-07",
+      "headline": "Redesigned and optimized the Feedboard interface",
+      "summary": "Reworked the campaign board into a flatter Apple-style interface, added responsive Liquid Glass controls and a space-video backdrop, then reduced rendering overhead with lazy-loaded assets, virtualized video cards, CSS transitions, and a smaller SVG timeline implementation.",
+      "technologies": [
+        "React",
+        "TypeScript",
+        "CSS",
+        "Vite",
+        "SVG"
+      ],
+      "evidenceUrl": "https://github.com/Michaelvasandani/Feed-the-hack/commit/c090d3a123adfebf631939976c1cf4822cd6e70c"
     },
     {
       "id": "browser-click-page-tools",
       "date": "2026-10-26",
-      "headline": "Added page-drawing and page-action capabilities to browser-click",
-      "summary": "Merged the implementation of Marks and Page Actions, allowing the assistant to draw annotations on webpages and perform controlled in-page actions such as scrolling, clicking, and typing.",
+      "headline": "Added page annotations and controlled page actions to browser-click",
+      "summary": "Extended the Chrome extension so Claude Code can draw marks on pages and perform guarded scrolling, clicking, and typing actions. Added placement, page-tool, panel, native-host, settings, and integration test coverage around the new interaction flow.",
       "technologies": [
         "TypeScript",
-        "Chrome MV3",
+        "JavaScript",
+        "Chrome Extensions",
         "Claude Code",
-        "Native Messaging"
+        "Native Messaging",
+        "MCP"
       ],
       "evidenceUrl": "https://github.com/Michaelvasandani/browser-click/pull/25"
     }

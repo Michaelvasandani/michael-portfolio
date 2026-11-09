@@ -17,12 +17,12 @@
     "R_kgDOT7lMFg",
     "R_kgDOT6m7uQ"
   ],
-  "activityCursor": "25822166145",
+  "activityCursor": "26566576817",
   "lastPinSyncAt": "2026-09-11T20:59:17.393Z",
-  "lastDigestRefreshAt": "2026-11-02T09:39:29.602Z",
+  "lastDigestRefreshAt": "2026-11-09T09:56:47.917Z",
   "checkpoint": {
-    "revision": "f904b4f4fff14a4ae3b71f86d3f0ec77cb5dc94b",
-    "committedAt": "2026-11-02T09:39:29.602Z"
+    "revision": "6870a7b27771397f16569e275397d766b77d179a",
+    "committedAt": "2026-11-09T09:56:47.917Z"
   },
   "publishedRevision": null,
   "openIncidentFingerprints": [],
