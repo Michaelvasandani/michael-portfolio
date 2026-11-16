@@ -1,51 +1,45 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-09T09:56:47.917Z",
+  "updatedAt": "2026-11-16T09:55:18.479Z",
   "entries": [
     {
-      "id": "feed-the-hack-campaign-board",
-      "date": "2026-11-07",
-      "headline": "Built an end-to-end campaign board with creator discovery and AI insights",
-      "summary": "Implemented the Feed the Hack campaign pipeline across fetching, classification, metrics, search, creator discovery, and a React/FastAPI board. Added GMI video signals, Claude/GMI campaign insights, fallback behavior, saved boards, outreach drafts, next briefs, and an ask bar.",
+      "id": "fot-canva-event-card-automation",
+      "date": "2026-11-10",
+      "headline": "Built the FoT Canva event-card automation workflow",
+      "summary": "Added a reusable agent skill for creating Founders on Tap event cards by copying Canva master pages, along with extracted brand assets, Canva IDs, text-slot metadata, house-voice guidance, and finished Luma examples.",
       "technologies": [
-        "Python",
-        "FastAPI",
-        "React",
-        "TypeScript",
-        "Oriane",
-        "GMI Cloud",
-        "Claude"
+        "Claude Code",
+        "Codex",
+        "Canva"
       ],
-      "evidenceUrl": "https://github.com/Michaelvasandani/Feed-the-hack/commit/a6327d156023ab54f6ebf1aa4fc9d10f4b71eafb"
-    },
-    {
-      "id": "feed-the-hack-ui-redesign-performance",
-      "date": "2026-11-07",
-      "headline": "Redesigned and optimized the Feedboard interface",
-      "summary": "Reworked the campaign board into a flatter Apple-style interface, added responsive Liquid Glass controls and a space-video backdrop, then reduced rendering overhead with lazy-loaded assets, virtualized video cards, CSS transitions, and a smaller SVG timeline implementation.",
-      "technologies": [
-        "React",
-        "TypeScript",
-        "CSS",
-        "Vite",
-        "SVG"
-      ],
-      "evidenceUrl": "https://github.com/Michaelvasandani/Feed-the-hack/commit/c090d3a123adfebf631939976c1cf4822cd6e70c"
+      "evidenceUrl": "https://github.com/Michaelvasandani/fot-canva-automations/commit/9f15e34977098f85ba4835c847ae96baabfa3176"
     },
     {
       "id": "browser-click-page-tools",
       "date": "2026-10-26",
-      "headline": "Added page annotations and controlled page actions to browser-click",
-      "summary": "Extended the Chrome extension so Claude Code can draw marks on pages and perform guarded scrolling, clicking, and typing actions. Added placement, page-tool, panel, native-host, settings, and integration test coverage around the new interaction flow.",
+      "headline": "Added page-drawing and page-action capabilities to browser-click",
+      "summary": "Merged the implementation of Marks and Page Actions, including page annotations, controlled scrolling, clicking, typing, placement, permissions, and supporting tests and documentation.",
       "technologies": [
         "TypeScript",
         "JavaScript",
         "Chrome Extensions",
-        "Claude Code",
-        "Native Messaging",
-        "MCP"
+        "Claude Code"
       ],
       "evidenceUrl": "https://github.com/Michaelvasandani/browser-click/pull/25"
+    },
+    {
+      "id": "browser-click-claude-code-backend",
+      "date": "2026-10-24",
+      "headline": "Added Claude Code as a second browser-click answer backend",
+      "summary": "Merged native-host and extension changes that let browser-click route conversations through a local Claude Code process, preserve resumable sessions, and expose backend selection and setup in the options page.",
+      "technologies": [
+        "TypeScript",
+        "JavaScript",
+        "Node.js",
+        "Chrome Extensions",
+        "Claude Code"
+      ],
+      "evidenceUrl": "https://github.com/Michaelvasandani/browser-click/pull/15"
     }
   ]
 }
