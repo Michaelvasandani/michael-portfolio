@@ -1,45 +1,5 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-16T09:55:18.479Z",
-  "entries": [
-    {
-      "id": "fot-canva-event-card-automation",
-      "date": "2026-11-10",
-      "headline": "Built the FoT Canva event-card automation workflow",
-      "summary": "Added a reusable agent skill for creating Founders on Tap event cards by copying Canva master pages, along with extracted brand assets, Canva IDs, text-slot metadata, house-voice guidance, and finished Luma examples.",
-      "technologies": [
-        "Claude Code",
-        "Codex",
-        "Canva"
-      ],
-      "evidenceUrl": "https://github.com/Michaelvasandani/fot-canva-automations/commit/9f15e34977098f85ba4835c847ae96baabfa3176"
-    },
-    {
-      "id": "browser-click-page-tools",
-      "date": "2026-10-26",
-      "headline": "Added page-drawing and page-action capabilities to browser-click",
-      "summary": "Merged the implementation of Marks and Page Actions, including page annotations, controlled scrolling, clicking, typing, placement, permissions, and supporting tests and documentation.",
-      "technologies": [
-        "TypeScript",
-        "JavaScript",
-        "Chrome Extensions",
-        "Claude Code"
-      ],
-      "evidenceUrl": "https://github.com/Michaelvasandani/browser-click/pull/25"
-    },
-    {
-      "id": "browser-click-claude-code-backend",
-      "date": "2026-10-24",
-      "headline": "Added Claude Code as a second browser-click answer backend",
-      "summary": "Merged native-host and extension changes that let browser-click route conversations through a local Claude Code process, preserve resumable sessions, and expose backend selection and setup in the options page.",
-      "technologies": [
-        "TypeScript",
-        "JavaScript",
-        "Node.js",
-        "Chrome Extensions",
-        "Claude Code"
-      ],
-      "evidenceUrl": "https://github.com/Michaelvasandani/browser-click/pull/15"
-    }
-  ]
+  "updatedAt": "2026-12-14T17:42:26.629Z",
+  "entries": []
 }

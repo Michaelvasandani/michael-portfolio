@@ -19,10 +19,10 @@
   ],
   "activityCursor": "26818954672",
   "lastPinSyncAt": "2026-09-11T20:59:17.393Z",
-  "lastDigestRefreshAt": "2026-11-16T09:55:18.479Z",
+  "lastDigestRefreshAt": "2026-12-14T17:42:26.629Z",
   "checkpoint": {
-    "revision": "53ff84133abbc288aeeefe41b72e3c66c1feee53",
-    "committedAt": "2026-11-16T09:55:18.479Z"
+    "revision": "0a36fcdb892286c6879394febf89b31b09476ac0",
+    "committedAt": "2026-12-14T17:42:26.629Z"
   },
   "publishedRevision": null,
   "openIncidentFingerprints": [],
